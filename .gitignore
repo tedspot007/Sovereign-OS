@@ -1,0 +1,17 @@
+Filename: .gitignore
+Content:
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Secrets
+.env
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
